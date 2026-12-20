@@ -31,11 +31,11 @@ Systems & Process      ->  Requirements, gap analysis, UAT, SAP EWM/ERP
 
 | Project | Domain | Tools |
 | --- | --- | --- |
-| [WMS KPI & Data Integrity Analysis](link-to-repo) | Warehouse Operations | SQL (SQLite), DBeaver |
-| [HR Business Insights – People Analytics](link-to-repo) | Workforce Analytics | SQL, Python, BI |
-| [Inventory Management & Procurement Optimization](link-to-repo) | Inventory & Procurement | SAP ERP, Excel |
-| [Operations & Cost Optimization Dashboard](link-to-repo) | Operations & Cost Analytics | Python, SQL, Power BI |
-| [Predictive Sales & Demand Forecasting Dashboard](link-to-repo) | Predictive & Supply Chain Analytics | Python, Tableau |
+| [WMS KPI & Data Integrity Analysis](https://github.com/nitishbujula-lab/wms-kpi-data-integrity-analysis) | Warehouse Operations | SQL (SQLite), DBeaver |
+| [HR Business Insights – People Analytics](https://github.com/nitishbujula-lab/hr-business-insights-people-analytics) | Workforce Analytics | SQL, Python, BI |
+| [Inventory Management & Procurement Optimization](https://github.com/nitishbujula-lab/inventory-management-procurement-optimization) | Inventory & Procurement | SAP ERP, Excel |
+| [Operations & Cost Optimization Dashboard](https://github.com/nitishbujula-lab/operations-cost-optimization-dashboard) | Operations & Cost Analytics | Python, SQL, Power BI |
+| [Predictive Sales & Demand Forecasting Dashboard](https://github.com/nitishbujula-lab/predictive-sales-demand-forecasting) | Predictive & Supply Chain Analytics | Python, Tableau |
 
 ---
 
