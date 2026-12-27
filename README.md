@@ -26,7 +26,7 @@ SQL, Power BI (DAX and Power Query), Tableau, and Excel. I also have operational
 ## Other projects
 
 - [Predictive Sales and Demand Forecasting](https://github.com/nitishbujula-lab/predictive-sales-demand-forecasting): demand forecasting to support inventory planning and replenishment decisions, using Tableau, SQL, and Excel.
-- [HR Business Insights: People Analytics](https://github.com/nitishbujula-lab/hr-business-insights-people-analytics): workforce reporting on attrition, headcount, hiring trends, and engagement, using Power BI, SQL, and Excel.
+- [HR Business Insights: People Analytics](https://github.com/nitishbujula-lab/hr-business-insights-people-analytics): workforce planning and people analytics dashboards for attrition, headcount, and allocation, using SQL and BI dashboards.
 
 ## Currently learning
 
