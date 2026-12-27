@@ -1,81 +1,39 @@
+# Nitish Bujula
 
-## Hi there 👋, I'm Nitish Bujula
+**Supply Chain and Business Operations Analyst** working across warehouse operations, inventory, and procurement analytics.
 
-**Business Systems & Operations Analyst** with 4+ years of experience in
-supply chain, procurement, warehouse operations, and ERP environments.
-I turn operational data into business decisions through KPI frameworks,
-data-quality checks, process optimization, and actionable dashboards.
+I use operational data to answer practical questions: where inventory accuracy is breaking down, which replenishment and supplier issues need attention first, and whether the KPIs on a dashboard can be trusted. My background includes 4+ years in supply chain, procurement, warehouse operations, and ERP environments, plus an M.S. in Engineering Management from the University of Houston-Clear Lake (2025).
 
----
+## What I do
 
-## What I Do
+- Build warehouse, inventory, and procurement KPI reporting with clear definitions and denominators
+- Check operational data for gaps, duplicates, and records that would distort a KPI
+- Analyze stock movement, replenishment, lead times, and supplier performance
+- Turn ERP and supplier data into dashboards that support day to day decisions
 
-Operations Analytics   ->  Inventory, fulfillment, and procurement KPIs  
-Data Analysis          ->  SQL, Python, Advanced Excel (VBA, Power Query)  
-Reporting & BI         ->  Power BI (DAX), Tableau  
-Predictive Analytics   ->  Demand forecasting, workforce planning  
-Systems & Process      ->  Requirements, gap analysis, UAT, SAP EWM/ERP  
+## Core tools
 
----
+SQL, Power BI (DAX and Power Query), Tableau, and Excel. I also have operational exposure to SAP EWM and SAP ERP workflows. That exposure is from using the systems in operations, not from configuring them.
 
-## Experience
+## Featured supply chain projects
 
-| Company | Role | Period |
-| --- | --- | --- |
-| Information Tech Warehouse LLC | Business Analyst | Apr 2025 - Present |
-| Navi Engineering | Procurement & Operations Analyst | Jan 2020 - Nov 2022 |
+| Project | Business question | Tools | Headline finding |
+| --- | --- | --- | --- |
+| [WMS KPI and Data Integrity Analysis](https://github.com/nitishbujula-lab/wms-kpi-data-integrity-analysis) | Can warehouse KPIs across 5 distribution centers be trusted, and which sites need attention first? | SQL (SQLite), DBeaver, Tableau | In a simulated dataset of 30,000 orders, 5.67% of order lines had an exception and 5.12% of bin records had a negative quantity. |
+| [Inventory Management and Procurement Optimization](https://github.com/nitishbujula-lab/inventory-management-procurement-optimization) | Where do inventory accuracy gaps, lead time delays, and manual purchase requisition work slow material flow? | SAP ERP and SAP EWM operational workflows, Excel, Power BI, Tableau | The work focused on stock visibility, reorder timing, lead time review, and reducing manual steps in purchase requisitions. |
+| [Operations and Cost Optimization Dashboard](https://github.com/nitishbujula-lab/operations-cost-optimization-dashboard) | Which operational KPIs explain cost pressure, and where is there room to save? | SQL, Power BI, Excel | Scenario analysis pointed to a projected 12% reduction in operational costs in pilot categories. This is a projection, not realized savings. |
 
----
+## Other projects
 
-## Featured Projects
+- [Predictive Sales and Demand Forecasting](https://github.com/nitishbujula-lab/predictive-sales-demand-forecasting): demand forecasting to support inventory planning and replenishment decisions, using Tableau, SQL, and Excel.
+- [HR Business Insights: People Analytics](https://github.com/nitishbujula-lab/hr-business-insights-people-analytics): workforce reporting on attrition, headcount, hiring trends, and engagement, using Power BI, SQL, and Excel.
 
-| Project | Domain | Tools |
-| --- | --- | --- |
-| [WMS KPI & Data Integrity Analysis](https://github.com/nitishbujula-lab/wms-kpi-data-integrity-analysis) | Warehouse Operations | SQL (SQLite), DBeaver |
-| [HR Business Insights – People Analytics](https://github.com/nitishbujula-lab/hr-business-insights-people-analytics) | Workforce Analytics | SQL, Python, BI |
-| [Inventory Management & Procurement Optimization](https://github.com/nitishbujula-lab/inventory-management-procurement-optimization) | Inventory & Procurement | SAP ERP, Excel |
-| [Operations & Cost Optimization Dashboard](https://github.com/nitishbujula-lab/operations-cost-optimization-dashboard) | Operations & Cost Analytics | Python, SQL, Power BI |
-| [Predictive Sales & Demand Forecasting Dashboard](https://github.com/nitishbujula-lab/predictive-sales-demand-forecasting) | Predictive & Supply Chain Analytics | Python, Tableau |
+## Currently learning
 
----
+- Forecasting methods and safety stock planning, with more attention to forecast error and service level tradeoffs
+- Python, which I am still learning and do not yet list as a core skill
+- Lean Six Sigma Green Belt study
 
-## Tech Stack
+## Connect
 
-**Languages & Data:** SQL, Python, VBA, Excel, Power Query
-
-**Business Intelligence:** Power BI, DAX, Tableau
-
-**Enterprise Systems:** SAP ERP, SAP EWM, WMS
-
-**Analytics:** Data Analysis, KPI Development, Demand Forecasting, Workforce Planning, Inventory Optimization
-
-**Business Analysis:** Requirements Gathering, Process Mapping, Gap Analysis, UAT, Data Validation
-
----
-
-## Education
-
-- M.S. Engineering Management, University of Houston-Clear Lake (2025)
-- BBA, GITAM University (2020)
-
----
-
-## Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/nitishbujula/
-- Portfolio: https://datascienceportfol.io/nitishbujula
-
-<!--
-**nitishbujula-lab/nitishbujula-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/nitishbujula/)
