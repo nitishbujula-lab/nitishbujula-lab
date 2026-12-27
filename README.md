@@ -1,7 +1,7 @@
 
 ## Hi there 👋, I'm Nitish Bujula
 
-**Business Systems & Operations Analyst** with 3+ years of experience in
+**Business Systems & Operations Analyst** with 4+ years of experience in
 supply chain, procurement, warehouse operations, and ERP environments.
 I turn operational data into business decisions through KPI frameworks,
 data-quality checks, process optimization, and actionable dashboards.
